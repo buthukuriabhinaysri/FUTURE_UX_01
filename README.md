@@ -39,4 +39,4 @@ Internship Details
 - Organization: Future Interns
 - Domain: UI/UX Design
 - Task: 01
-- https://www.figma.com/proto/oFOm9UnszKyCvUUhmZy1Jf/Untitled?node-id=140-51&starting-point-node-id=140%3A51&t=mU2CniV34tcU7Sfl-1
+- https://www.figma.com/proto/Z6lOEXDf2A8O0bK5PH4VlX/Untitled?node-id=2-19&t=ML9w1Tnz4br0k7D3-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A19
